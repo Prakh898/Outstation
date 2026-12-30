@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f2">
+  <title>WeConnect — Different Roots, One Campus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=readable-type-v3">
+</head>
+<body>
+  <section class="landing-page" id="landing-page">
+    <header class="landing-header">
+      <a class="brand" href="#" aria-label="WeConnect">
+        <span class="brand-mark">w<span>+</span></span>
+        <span class="brand-name">WeConnect<small>WE SCHOOL · MUMBAI</small></span>
+      </a>
+      <div class="landing-header-note"><span class="online-dot"></span> A community that feels like home</div>
+      <button class="landing-create" id="landing-register" type="button">New to WeSchool? <strong>Create a profile <span>↗</span></strong></button>
+    </header>
+    <main class="landing-layout">
+      <section class="landing-story">
+        <span class="landing-eyebrow"><span></span> YOUR PEOPLE ARE HERE</span>
+        <h1>Different roots.<br><em>One campus.</em></h1>
+        <p class="landing-lede">A new city feels a little smaller when you already know someone. Find your buddy, your favourite flavours and your place at WeSchool.</p>
+        <div class="landing-perks">
+          <div class="perk"><span class="perk-icon">↗</span><span><strong>A buddy who gets it</strong><small>Meet a senior who shares your roots or language.</small></span></div>
+          <div class="perk"><span class="perk-icon">✳</span><span><strong>A taste of home</strong><small>Find regional food and familiar kitchens nearby.</small></span></div>
+          <div class="perk"><span class="perk-icon">♡</span><span><strong>A circle of your own</strong><small>Show up, share a story and find your people.</small></span></div>
+        </div>
+        <div class="landing-art" aria-hidden="true">
+          <div class="landing-art-ring"></div>
+          <div class="landing-sun"></div>
+          <span class="landing-person person-one">न</span>
+          <span class="landing-person person-two">வ</span>
+          <span class="landing-person person-three">ગ</span>
+          <span class="landing-person person-four">ব</span>
+          <span class="landing-art-flower">✿</span>
+          <span class="landing-art-caption">many stories, one home</span>
+        </div>
+        <div class="landing-footnote"><span class="landing-footnote-mark">✳</span> Different roots, one campus. <span>WeSchool · Mumbai</span></div>
+      </section>
+
+      <section class="landing-login" id="landing-login" aria-labelledby="login-heading">
+        <div class="login-card">
+          <div class="login-card-mark">w<span>+</span></div>
+          <div id="landing-login-panel">
+            <span class="eyebrow">WELCOME TO YOUR WESCHOOL CIRCLE</span>
+            <h2 id="login-heading">Welcome back.</h2>
+            <p class="login-intro">Sign in to reconnect with your buddy and community.</p>
+            <form id="login-form">
+              <label class="login-field">Campus email
+                <span class="login-input-wrap"><span class="login-field-icon">✉</span><input type="email" name="email" placeholder="you@weschool.edu" autocomplete="username" required></span>
+              </label>
+              <label class="login-field">Password
+                <span class="login-input-wrap"><span class="login-field-icon">⌑</span><input type="password" name="password" placeholder="Enter your password" autocomplete="current-password" minlength="6" required><button class="password-toggle" id="password-toggle" type="button" aria-label="Show password">Show</button></span>
+              </label>
+              <p class="login-error hidden" id="login-error" role="alert"></p>
+              <button class="button button-dark login-submit" type="submit">Log in to WeConnect <span>→</span></button>
+            </form>
+            <div class="login-divider"><span>OR TRY THE DEMO</span></div>
+            <button class="demo-login" id="demo-login" type="button"><span class="demo-avatar">w</span><span><strong>Explore with a sample account</strong><small>See the WeConnect campus experience</small></span><b>↗</b></button>
+            <p class="login-signup">New to campus? <button id="landing-register-inline" type="button">Create your student profile</button></p>
+            <p class="prototype-note">Prototype sign-in: any email and password works. Authentication can be connected to campus SSO later.</p>
+          </div>
+          <div class="landing-signup-panel hidden" id="landing-signup-panel" aria-labelledby="signup-heading">
+            <span class="eyebrow">YOUR WESCHOOL CIRCLE</span>
+            <h2 id="signup-heading" tabindex="-1">Join your WeSchool circle.</h2>
+            <p class="login-intro">Choose how you'd like to be part of the community.</p>
+            <div class="landing-role-tabs" role="group" aria-label="Choose your profile type">
+              <button class="landing-role-tab active" id="landing-student-tab" type="button" aria-pressed="true" aria-controls="landing-student-form" data-landing-role="student">I'm a new student</button>
+              <button class="landing-role-tab" id="landing-senior-tab" type="button" aria-pressed="false" aria-controls="landing-senior-form" data-landing-role="senior">I'm a senior buddy</button>
+            </div>
+            <form id="landing-student-form">
+              <p class="signup-form-intro">Tell us a little about yourself so we can make a thoughtful buddy match.</p>
+              <div class="landing-signup-grid">
+                <label class="login-field signup-full-field">Full name
+                  <input name="name" placeholder="e.g. Aarav Mehta" autocomplete="name" required>
+                </label>
+                <label class="login-field">Campus email
+                  <input type="email" name="email" placeholder="you@weschool.edu" autocomplete="email" required>
+                </label>
+                <label class="login-field">Mobile number
+                  <input type="tel" name="phone" placeholder="+91 98765 43210" autocomplete="tel" required>
+                </label>
+                <label class="login-field">Home state
+                  <select name="state" required><option value="">Choose your state</option><option>Maharashtra</option><option>Gujarat</option><option>Rajasthan</option><option>Delhi</option><option>Karnataka</option><option>Tamil Nadu</option><option>Kerala</option><option>West Bengal</option><option>Uttar Pradesh</option><option>Punjab</option><option>Other</option></select>
+                </label>
+                <label class="login-field">Preferred language
+                  <select name="language" required><option value="">Choose a language</option><option>Hindi</option><option>Marathi</option><option>Gujarati</option><option>Tamil</option><option>Kannada</option><option>Malayalam</option><option>Bengali</option><option>Punjabi</option><option>English</option><option>Other</option></select>
+                </label>
+                <label class="login-field signup-full-field">Food preferences
+                  <select name="food" required><option value="" selected disabled>Choose your preference</option><option>No preference</option><option>Vegetarian</option><option>Non-vegetarian</option><option>Vegan</option><option>Jain</option><option>Regional / home-style</option></select>
+                </label>
+                <label class="login-field signup-full-field">Dietary requirements <span class="signup-optional">Optional</span>
+                  <input name="dietary" placeholder="Allergies, restrictions or anything we should know">
+                </label>
+              </div>
+              <p class="login-error hidden" id="signup-error" role="alert"></p>
+              <button class="button button-dark login-submit" type="submit">Create my student profile <span>→</span></button>
+              <p class="signup-privacy">Your details are only shared with your assigned buddy.</p>
+            </form>
+            <form class="hidden" id="landing-senior-form">
+              <p class="signup-form-intro">Share your background and contact details to welcome a new student.</p>
+              <div class="landing-signup-grid">
+                <label class="login-field signup-full-field">Full name
+                  <input name="name" placeholder="e.g. Naina Kulkarni" autocomplete="name" required>
+                </label>
+                <label class="login-field">Campus email
+                  <input type="email" name="email" placeholder="you@weschool.edu" autocomplete="email" required>
+                </label>
+                <label class="login-field">Mobile number
+                  <input type="tel" name="phone" placeholder="+91 98765 43210" autocomplete="tel" required>
+                </label>
+                <label class="login-field">Home state
+                  <select name="state" required><option value="">Choose your state</option><option>Maharashtra</option><option>Gujarat</option><option>Rajasthan</option><option>Delhi</option><option>Karnataka</option><option>Tamil Nadu</option><option>Kerala</option><option>West Bengal</option><option>Uttar Pradesh</option><option>Punjab</option><option>Other</option></select>
+                </label>
+                <label class="login-field">Languages you speak
+                  <input name="language" placeholder="e.g. Marathi, Hindi" required>
+                </label>
+                <label class="login-field signup-full-field">Cultural background & interests
+                  <textarea name="background" rows="3" placeholder="Share traditions, food, or campus tips you enjoy introducing to others…" required></textarea>
+                </label>
+              </div>
+              <p class="login-error hidden" id="senior-signup-error" role="alert"></p>
+              <button class="button button-dark login-submit" type="submit">Join as a senior buddy <span>→</span></button>
+              <p class="signup-privacy">We'll reach out when a new student is matched with you.</p>
+            </form>
+            <p class="login-signup"><button id="landing-back-to-login" type="button">← Back to sign in</button></p>
+          </div>
+        </div>
+        <div class="login-side-note"><span>✦</span> Come as you are. There's a place for you here.</div>
+      </section>
+    </main>
+  </section>
+
+  <div class="app-shell hidden" id="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#dashboard" aria-label="WeConnect home">
+        <span class="brand-mark">w<span>+</span></span>
+        <span class="brand-name">WeConnect<small>WE SCHOOL · MUMBAI</small></span>
+      </a>
+      <div class="side-label">YOUR CAMPUS</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#dashboard" data-view="dashboard"><span class="nav-icon">⌂</span> My dashboard</a>
+        <a class="nav-link" href="#registration" data-view="registration"><span class="nav-icon">＋</span> Join the community</a>
+        <a class="nav-link" href="#food" data-view="food"><span class="nav-icon">♧</span> Food directory</a>
+        <a class="nav-link" href="#services" data-view="services"><span class="nav-icon">▦</span> Local services</a>
+        <a class="nav-link" href="#community" data-view="community"><span class="nav-icon">♡</span> Community</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card">
+          <span class="help-spark">✳</span>
+          <strong>New around here?</strong>
+          <p>Your people are closer than you think.</p>
+          <button class="text-button" data-go="community">Explore community <span>→</span></button>
+        </div>
+        <div class="profile-mini">
+          <div class="avatar avatar-small avatar-you">A</div>
+          <div><strong id="sidebar-name">Aarav Mehta</strong><small>PGDM · Class of 2027</small></div>
+          <span class="online-dot"></span>
+        </div>
+        <button class="logout-button" id="logout-button" type="button">↗ <span>Sign out</span></button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="menu-toggle" aria-label="Open navigation">☰</button>
+        <div class="breadcrumbs"><span>WeConnect</span><span class="crumb-slash">/</span><strong id="page-crumb">My dashboard</strong></div>
+        <div class="topbar-right">
+          <span class="campus-pill"><span class="online-dot"></span> Mumbai campus</span>
+          <button class="icon-button" aria-label="Notifications" title="Notifications">♧<i></i></button>
+          <div class="avatar avatar-small avatar-you top-avatar">A</div>
+        </div>
+      </header>
+
+      <div class="content-wrap">
+        <section class="view-section active" id="view-dashboard">
+          <div class="welcome-row">
+            <div>
+              <div class="eyebrow"><span class="eyebrow-line"></span> <span id="today-date"></span></div>
+              <h1>Your campus, <em>your people.</em></h1>
+              <p class="page-intro">A little home away from home starts with a hello.</p>
+            </div>
+            <button class="button button-dark" data-go="community">Find your people <span>↗</span></button>
+          </div>
+
+          <div class="welcome-banner">
+            <div class="banner-copy">
+              <span class="banner-kicker">A NEW CHAPTER, TOGETHER</span>
+              <h2>Different roots.<br><em>One campus.</em></h2>
+              <p>Meet your people, find your flavours, and feel at home at WeSchool.</p>
+              <button class="button button-light" data-go="registration">Get started <span>→</span></button>
+            </div>
+            <div class="banner-art" aria-hidden="true">
+              <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+              <div class="art-sun"></div><div class="art-leaf leaf-one">✳</div><div class="art-leaf leaf-two">✳</div>
+              <div class="art-circle circle-one"><span>नमस्ते</span></div>
+              <div class="art-circle circle-two"><span>வணக்கம்</span></div>
+              <div class="art-circle circle-three"><span>નમસ્તે</span></div>
+              <div class="art-center">✦</div>
+              <span class="art-caption">many stories, one home</span>
+            </div>
+            <span class="banner-decoration">✳</span>
+          </div>
+
+          <div class="section-heading">
+            <div><span class="eyebrow">YOUR WESCHOOL CIRCLE</span><h2>Start with a familiar face</h2></div>
+            <button class="link-button" data-go="registration">View all <span>→</span></button>
+          </div>
+          <div class="dashboard-grid">
+            <article class="buddy-card">
+              <div class="card-topline"><span class="status-label"><span class="status-dot"></span> YOUR BUDDY</span><span class="match-tag">92% match</span></div>
+              <div class="buddy-main">
+                <div class="avatar avatar-large avatar-naina">N<span class="avatar-spark">✳</span></div>
+                <div class="buddy-info"><h3 id="buddy-name">Naina Kulkarni</h3><p class="buddy-role">PGDM · 2nd year <span>·</span> Pune, Maharashtra</p><div class="tag-row"><span class="tag">Marathi</span><span class="tag">Hindi</span><span class="tag">Foodie</span></div></div>
+              </div>
+              <p class="buddy-note" id="buddy-bio">“Moved to Mumbai for school too. Always happy to share my favourite misal spots and help you find your feet!”</p>
+              <div class="buddy-footer"><span><span class="online-dot"></span> Usually replies in a few hours</span><button class="button button-green" id="contact-buddy">Say hello <span>↗</span></button></div>
+            </article>
+            <article class="quick-card quick-food" data-go="food" role="button" tabindex="0" aria-label="Explore the food directory">
+              <div class="quick-icon">♨</div><span class="quick-overline">A TASTE OF HOME</span><h3>Craving something<br>familiar?</h3><p>Find regional food, local cooks & tiffin services around campus.</p><span class="quick-arrow">Explore food <b>↗</b></span><span class="quick-deco">✳</span>
+            </article>
+            <article class="quick-card quick-service" data-go="services" role="button" tabindex="0" aria-label="Explore local services">
+              <div class="quick-icon">⌖</div><span class="quick-overline">SETTLE IN, EASILY</span><h3>The little things,<br>sorted.</h3><p>Trusted spots for groceries, laundry, pharmacies and more.</p><span class="quick-arrow">Explore local services <b>↗</b></span><span class="quick-deco">✳</span>
+            </article>
+          </div>
+
+          <div class="bottom-grid">
+            <div class="upcoming-card">
+              <div class="section-heading compact"><div><span class="eyebrow">ON THE CALENDAR</span><h2>Coming together</h2></div><button class="link-button" data-go="community">All events <span>→</span></button></div>
+              <div class="event-row"><div class="event-date"><strong>19</strong><span>JUL</span></div><div class="event-detail"><span class="event-type">FOOD & FRIENDS</span><h3>Potluck: A plate from home</h3><p>Student lounge · 5:30 PM</p></div><button class="event-action" data-join="potluck" aria-label="Join Potluck">↗</button></div>
+              <div class="event-row"><div class="event-date date-lilac"><strong>23</strong><span>JUL</span></div><div class="event-detail"><span class="event-type event-purple">CAMPUS WALK</span><h3>First-week campus crawl</h3><p>Meet at the main gate · 4:00 PM</p></div><button class="event-action" data-join="campus-walk" aria-label="Join campus walk">↗</button></div>
+            </div>
+            <div class="quote-card"><span class="quote-mark">“</span><blockquote>Home isn't just a place.<br>Sometimes it's a plate of<br>your favourite food.</blockquote><div class="quote-by"><span class="quote-avatar">M</span><span><strong>Meera, Class of 2026</strong><small>Gujarat → Mumbai</small></span></div><span class="quote-flower">✿</span></div>
+          </div>
+        </section>
+
+        <section class="view-section" id="view-registration">
+          <div class="page-header"><div><span class="eyebrow">YOUR WESCHOOL CIRCLE</span><h1>Let's get to <em>know you.</em></h1><p class="page-intro">A few details help us find your people, your flavours and your home away from home.</p></div></div>
+          <div class="registration-layout">
+            <div class="form-panel">
+              <div class="form-tabs" role="tablist" aria-label="Registration type">
+                <button class="form-tab active" type="button" data-form="student">I'm a new student</button>
+                <button class="form-tab" type="button" data-form="senior">I'm a senior buddy</button>
+              </div>
+              <form id="student-form" class="registration-form">
+                <div class="form-title"><span class="form-step">01 / STUDENT PROFILE</span><h2>Your story starts here</h2><p>Tell us a little about yourself so we can make a thoughtful match.</p></div>
+                <div class="field-grid">
+                  <label class="field full-field">Full name<input name="name" placeholder="e.g. Aarav Mehta" required autocomplete="name"></label>
+                  <label class="field">Email address<input type="email" name="email" placeholder="you@weschool.edu" required autocomplete="email"></label>
+                  <label class="field">Mobile number<input type="tel" name="phone" placeholder="+91 98765 43210" required autocomplete="tel"></label>
+                  <label class="field">Home state<select name="state" required><option value="">Choose your state</option><option>Maharashtra</option><option>Gujarat</option><option>Rajasthan</option><option>Delhi</option><option>Karnataka</option><option>Tamil Nadu</option><option>Kerala</option><option>West Bengal</option><option>Uttar Pradesh</option><option>Punjab</option><option>Other</option></select></label>
+                  <label class="field">Preferred language<select name="language" required><option value="">Choose a language</option><option>Hindi</option><option>Marathi</option><option>Gujarati</option><option>Tamil</option><option>Kannada</option><option>Malayalam</option><option>Bengali</option><option>Punjabi</option><option>English</option><option>Other</option></select></label>
+                  <label class="field full-field">Food preferences<select name="food"><option value="No preference">No preference</option><option>Vegetarian</option><option>Non-vegetarian</option><option>Vegan</option><option>Jain</option><option>Regional / home-style</option></select></label>
+                  <label class="field full-field">Dietary requirements <span class="optional">OPTIONAL</span><input name="dietary" placeholder="Allergies, restrictions or anything we should know"></label>
+                </div>
+                <button class="button button-dark form-submit" type="submit">Find my buddy <span>→</span></button>
+                <p class="privacy-note">Your details are only shared with your assigned buddy.</p>
+              </form>
+              <form id="senior-form" class="registration-form hidden">
+                <div class="form-title"><span class="form-step">01 / BUDDY PROFILE</span><h2>Be someone's first hello.</h2><p>Share your details to welcome a new student into the WeSchool community.</p></div>
+                <div class="field-grid">
+                  <label class="field full-field">Full name<input name="name" placeholder="e.g. Naina Kulkarni" required autocomplete="name"></label>
+                  <label class="field">Email address<input type="email" name="email" placeholder="you@weschool.edu" required autocomplete="email"></label>
+                  <label class="field">Mobile number<input type="tel" name="phone" placeholder="+91 98765 43210" required autocomplete="tel"></label>
+                  <label class="field">Home state<select name="state" required><option value="">Choose your state</option><option>Maharashtra</option><option>Gujarat</option><option>Rajasthan</option><option>Delhi</option><option>Karnataka</option><option>Tamil Nadu</option><option>Kerala</option><option>West Bengal</option><option>Uttar Pradesh</option><option>Punjab</option><option>Other</option></select></label>
+                  <label class="field">Languages you speak<input name="language" placeholder="e.g. Marathi, Hindi" required></label>
+                  <label class="field full-field">Cultural background & interests<textarea name="background" rows="3" placeholder="Tell us about your culture, favourite traditions, food or campus tips…" required></textarea></label>
+                </div>
+                <button class="button button-dark form-submit" type="submit">Become a buddy <span>→</span></button>
+                <p class="privacy-note">We'll reach out when a new student is matched with you.</p>
+              </form>
+            </div>
+            <aside class="registration-aside"><div class="aside-illustration">✳<span>नमस्ते</span><i>✿</i></div><span class="eyebrow">WHY WE CONNECT</span><h2>Arriving is easier<br>when you're <em>expected.</em></h2><p>Our buddy system pairs first-year students with a senior who shares a language, a hometown, or simply the same love for home-cooked food.</p><div class="aside-stat"><strong>1:1</strong><span>thoughtful matches,<br>made around you</span></div></aside>
+          </div>
+        </section>
+
+        <section class="view-section" id="view-food">
+          <div class="page-header"><div><span class="eyebrow">A LITTLE TASTE OF HOME</span><h1>Good food, <em>good feels.</em></h1><p class="page-intro">Regional kitchens and familiar flavours, all around the Mumbai campus.</p></div></div>
+          <div class="directory-controls"><label class="search-box"><span>⌕</span><input id="food-search" type="search" placeholder="Search dishes, cuisine or a place…" aria-label="Search food directory"></label><div class="filter-group" id="food-filters"><button class="filter-chip active" data-filter="All">All spots</button><button class="filter-chip" data-filter="Restaurant">Restaurants</button><button class="filter-chip" data-filter="Tiffin">Tiffin & cooks</button></div></div>
+          <div class="food-attribute-filters" aria-label="Filter food by region and dietary preference">
+            <label class="food-attribute-filter">State<select id="food-state-filter" aria-label="Filter by state"></select></label>
+            <label class="food-attribute-filter">Cuisine<select id="food-cuisine-filter" aria-label="Filter by cuisine"></select></label>
+            <label class="food-attribute-filter">Veg / non-veg<select id="food-diet-filter" aria-label="Filter by food type"></select></label>
+          </div>
+          <div class="directory-meta"><span id="food-count">6 places to discover</span><span class="nearby-label"><span class="online-dot"></span> Near WeSchool, Mumbai</span></div>
+          <div class="listing-grid" id="food-list"></div>
+        </section>
+
+        <section class="view-section" id="view-services">
+          <div class="page-header"><div><span class="eyebrow">THE NEIGHBOURHOOD, FIGURED OUT</span><h1>Settle in, <em>stress less.</em></h1><p class="page-intro">The useful little places that make a new city feel like yours.</p></div></div>
+          <div class="directory-controls"><label class="search-box"><span>⌕</span><input id="service-search" type="search" placeholder="Search a service or neighbourhood…" aria-label="Search local services"></label><div class="filter-group" id="service-filters"><button class="filter-chip active" data-filter="All">Everything</button><button class="filter-chip" data-filter="Groceries">Groceries</button><button class="filter-chip" data-filter="Laundry">Laundry</button><button class="filter-chip" data-filter="Health">Health</button><button class="filter-chip" data-filter="Other">Other</button></div></div>
+          <div class="directory-meta"><span id="service-count">6 helpful spots</span><span class="nearby-label"><span class="online-dot"></span> Around campus</span></div>
+          <div class="listing-grid" id="service-list"></div>
+        </section>
+
+        <section class="view-section" id="view-community">
+          <div class="page-header"><div><span class="eyebrow">YOUR PEOPLE, YOUR PLACE</span><h1>There's room for <em>every story.</em></h1><p class="page-intro">Find your community, share what you love and make campus feel a little more like home.</p></div><button class="button button-dark" id="share-story">＋ Share your story</button></div>
+          <div class="community-hero"><div><span class="banner-kicker">BETTER, TOGETHER</span><h2>Many cultures.<br><em>One big family.</em></h2><p>Join a regional circle or show up for a moment worth sharing.</p></div><div class="community-collage" aria-hidden="true"><span class="collage-face face-a">न</span><span class="collage-face face-b">வ</span><span class="collage-face face-c">ગ</span><span class="collage-face face-d">ব</span><span class="collage-flower">✿</span></div></div>
+          <div class="section-heading community-heading"><div><span class="eyebrow">FIND YOUR CIRCLE</span><h2>Regional communities</h2></div><span class="muted-small">There's a place for you here</span></div>
+          <div class="community-grid" id="community-list"></div>
+          <div class="section-heading community-heading"><div><span class="eyebrow">LITTLE PIECES OF HOME</span><h2>Stories from your people</h2></div></div>
+          <div class="story-grid" id="community-stories"></div>
+          <div class="section-heading community-heading"><div><span class="eyebrow">SAVE YOU A SPOT?</span><h2>Little moments, big memories</h2></div></div>
+          <div class="community-events" id="community-events"></div>
+        </section>
+
+        <footer class="site-footer"><a class="footer-brand" href="#dashboard">w<span>+</span> WeConnect</a><span>Different roots, one campus. Made with care at WeSchool.</span><a href="mailto:weconnect@weschool.edu">Need a hand? <b>Say hello ↗</b></a></footer>
+      </div>
+    </main>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </div>
+  <dialog class="listing-dialog" id="listing-dialog" aria-labelledby="listing-dialog-title">
+    <div class="listing-dialog-panel">
+      <button class="listing-dialog-close" id="listing-dialog-close" type="button" aria-label="Close listing details">×</button>
+      <span class="eyebrow">WEConnect NEIGHBOURHOOD GUIDE</span>
+      <h2 id="listing-dialog-title"></h2>
+      <p class="listing-dialog-subtitle" id="listing-dialog-subtitle"></p>
+      <div id="listing-dialog-content"></div>
+      <p class="listing-dialog-disclaimer">Prototype sample data: listing details, ratings and customer reviews are fictional.</p>
+    </div>
+  </dialog>
+  <dialog class="community-dialog" id="community-dialog" aria-labelledby="community-dialog-title">
+    <div class="community-dialog-panel">
+      <button class="community-dialog-close" id="community-dialog-close" type="button" aria-label="Close community details">×</button>
+      <span class="eyebrow" id="community-dialog-kicker"></span>
+      <h2 id="community-dialog-title"></h2>
+      <p class="community-dialog-intro" id="community-dialog-intro"></p>
+      <div id="community-dialog-content"></div>
+      <p class="community-dialog-note">Community memberships, schedules and event attendance are sample details; confirm plans with student organizers.</p>
+    </div>
+  </dialog>
+  <script src="app.js?v=profile-roles"></script>
+</body>
+</html>
